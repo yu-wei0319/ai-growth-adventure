@@ -23,7 +23,12 @@ dist-ssr
 *.sln
 *.sw?
 
-# Env files
-.env
-.env.local
-.env.*.local
+# Build
+.next
+out
+build
+
+# Package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml

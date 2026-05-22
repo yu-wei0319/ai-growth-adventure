@@ -1,9 +1,8 @@
 {
   "name": "ai-growth-adventure",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.0.1",
   "type": "module",
-  "homepage": "https://yu-wei0319.github.io/ai-growth-adventure",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
@@ -13,18 +12,16 @@
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "framer-motion": "^10.16.4",
-    "zustand": "^4.4.0"
+    "framer-motion": "^10.16.4"
   },
   "devDependencies": {
-    "@types/react": "^18.2.0",
-    "@types/react-dom": "^18.2.0",
-    "@vitejs/plugin-react": "^4.1.0",
-    "typescript": "^5.2.0",
-    "vite": "^5.0.0",
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "typescript": "^5.0.2",
+    "vite": "^4.4.5",
     "tailwindcss": "^3.3.0",
-    "postcss": "^8.4.30",
-    "autoprefixer": "^10.4.16",
-    "gh-pages": "^6.1.0"
+    "postcss": "^8.4.24",
+    "autoprefixer": "^10.4.14",
+    "gh-pages": "^6.0.0"
   }
 }
