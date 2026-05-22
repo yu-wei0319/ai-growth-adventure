@@ -1,0 +1,11 @@
+.character-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.character-container .text-6xl,
+.character-container .text-8xl {
+  filter: drop-shadow(0 4px 8px rgba(168, 85, 247, 0.3));
+}
